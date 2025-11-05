@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>076黄泺兴</title>
+    <style>
+        * {
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+        }
+        .yijihezi {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            width: 400px;
+            height: 700px;
+            margin: auto;
+        }
+        .yijiliebiao {
+            width: 100px;
+            height: 200px;
+        }
+        .yijiliebiao>li {
+            float: left;
+            background-color: #eee;
+            width: 100px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 3px;
+            border-radius: 5px;
+        }
+        .A {
+            position: absolute;
+        }
+        .B {
+            position: relative;
+            top: 120px;
+        }
+        .erjihezi {
+            width: 120px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 96px;
+            display: none;
+        }
+        .erjihezi2 {
+            width: 120px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 96px;
+            top: -60px;
+            display: none;
+        }
+        .erjihezi3 {
+            width: 120px;
+            height: 134px;
+            background-color: #eee;
+            border-radius: 5px;
+            margin: 10px 5px;
+            position: absolute;
+            left: 900px;
+            display: none;
+        }
+        .erjiliebiao, .erjiliebiao2, .erjiliebiao3 {
+            padding: 0;
+        }
+        .erjiliebiao>li, .erjiliebiao2>li, .erjiliebiao3>li {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+            margin: 13px;
+        }
+        .yijiliebiao>li:hover>.erjihezi {
+            display: block;
+        }
+        .yijiliebiao>li:hover>.erjihezi2 {
+            display: block;
+        }
+        .yijiliebiao>li:hover>.erjihezi3 {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li class="A">
+                <a href="#">游戏</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">王者荣耀</a></li>
+                        <li><a href="#">英雄联盟</a></li>
+                        <li><a href="#">和平精英</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li class="B">
+                <a href="#">音乐</a>
+                <div class="erjihezi2">
+                    <ul class="erjiliebiao2">
+                        <li><a href="#">QQ音乐</a></li>
+                        <li><a href="#">网银云</a></li>
+                        <li><a href="#">酷狗音乐</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li class="C">
+                <a href="#">美食</a>
+                <div class="erjihezi3">
+                    <ul class="erjiliebiao3">
+                        <li><a href="#">水煮肉片</a></li>
+                        <li><a href="#">酸菜鱼</a></li>
+                        <li><a href="#">兰州拉面 </a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>    
+</body>
+</html>
